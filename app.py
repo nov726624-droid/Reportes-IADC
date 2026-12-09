@@ -1123,7 +1123,7 @@ if pagina == "Nueva evaluación":
                 fontSize=6,
                 leading=10,
                 textColor=colors.black,
-                alignment=4,
+                alignment=1,
             )
 
             tabla_comentarios = Table(
